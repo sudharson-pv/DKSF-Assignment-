@@ -1,0 +1,14 @@
+{
+  "seed": 1,
+  "simulator": "verilator",
+  "score": 0,
+  "max": 10,
+  "parts": {
+    "adder": {
+      "points": 0,
+      "max": 10,
+      "passed": 374,
+      "total": 1518
+    }
+  }
+}
